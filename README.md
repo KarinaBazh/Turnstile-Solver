@@ -137,6 +137,9 @@ docker run -d -p 3389:3389 -p 5000:5000 -e TZ=Asia/Baku --name turnstile_solver 
 
 ---
 
+### 🤖 Telegram Bot & Cloudflare Worker
+A production-ready Cloudflare Worker that connects Telegram to the solver API is available in [`cloudflare/telegram-worker`](cloudflare/telegram-worker). Follow the [deployment guide](docs/telegram-bot-cloudflare-workers.md) to configure secrets, deploy on Cloudflare, and secure the webhook with Telegram's secret token header.
+
 ### 📡 API Documentation
 #### Solve turnstile
 ```http
