@@ -1,0 +1,7 @@
+name = "turnstile-telegram-bot"
+main = "src/index.ts"
+compatibility_date = "2023-10-17"
+
+[vars]
+SOLVER_API_BASE_URL = "http://localhost:5000"
+ALLOWED_CHAT_IDS = ""
